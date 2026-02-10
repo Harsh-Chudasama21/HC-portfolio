@@ -1,0 +1,26 @@
+<section class="position-relative pt-0 iq-pb-70">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-12 wow fadeInUp title-box text-center">
+        <app-title-section
+          [titleSectionProp]="titleSectionProp"
+        ></app-title-section>
+      </div>
+    </div>
+    <div class="row">
+      <div *ngFor="let list of List" class="col-md-6 col-lg-4 col-sm-12">
+        <div class="iq-servicebox-three wow fadeInUp text-left">
+          <div class="servicebox-icon">
+            <i aria-hidden="true" class="flaticon flaticon-business"></i>
+          </div>
+          <div class="servicebox-detail">
+            <h5 class="mb-1">{{ list.title }}</h5>
+            <p class="mb-0">
+              {{ list.desc }}
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

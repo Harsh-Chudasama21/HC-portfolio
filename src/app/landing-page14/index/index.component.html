@@ -1,0 +1,26 @@
+<!-- Header component start-->
+<app-header
+  [logoImg]="logoImage"
+  [navItemList]="navItems"
+  [contactInfo]="contactInfo"
+></app-header>
+<!-- Header component end-->
+<!-- START REVOLUTION SLIDER -->
+<app-revolution-slider14></app-revolution-slider14>
+<!-- END REVOLUTION SLIDER -->
+<!-- MainContent -->
+<div class="main-content">
+  <app-ourclient [List]="List"></app-ourclient>
+  <app-our-services></app-our-services>
+  <app-about-us></app-about-us>
+  <app-our-services2></app-our-services2>
+  <app-our-counter></app-our-counter>
+  <app-our-partner [List1]="List1" [List2]="List2"></app-our-partner>
+  <app-blog></app-blog>
+</div>
+<!-- Footer start -->
+<app-footer
+  [logoImg]="footerLogoImage"
+  [contactInfo]="contactInfo"
+></app-footer>
+<!-- Footer end -->

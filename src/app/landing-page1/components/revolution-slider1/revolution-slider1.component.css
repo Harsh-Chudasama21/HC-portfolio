@@ -1,0 +1,7 @@
+.spinner0, .dot1, .dot2, .bounce1, .bounce2, .bounce3 {
+  display: none !important;
+}
+
+.fab.fa-whatsapp {
+  transform: translate(15px, 0);
+}

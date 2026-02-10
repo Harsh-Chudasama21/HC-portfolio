@@ -1,0 +1,45 @@
+<section class="position-relative overview-block-ptb iq-pb-70">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 mb-5 mb-lg-0">
+        <div class="row">
+          <div  *ngFor="let list1 of List1" class="col-lg-6 col-md-6">
+            <div
+              class="consult-services wow fadeInUp default none large text-left"
+              data-wow-delay="0.3s"
+            >
+              <div class="circle-effect">
+                <img
+                  src="{{ list1.img }}"
+                  class="img-fluid"
+                  alt="fancybox"
+                />
+              </div>
+              <h3 class="mb-2">{{list1.title}}</h3>
+              <p class="mb-0">
+                {{ list1.desc}}
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div *ngFor="let list2 of List2" class="col-lg-4 mt-4 wow fadeInUp">
+        <div class="title-box wow fadeInUp text-left">
+          <span class="title-design">{{ list2.title}}</span>
+          <h2>{{ list2.desc1 }}</h2>
+          <p>
+            {{list2.desc2}}
+          </p>
+        </div>
+        <div
+          class="layer_wrap iq-objects style-one left"
+          id="object_2115121124"
+        >
+          <span class="iq-objects-01">
+            <img src="./assets/images/others/20.png" alt="drive02" />
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

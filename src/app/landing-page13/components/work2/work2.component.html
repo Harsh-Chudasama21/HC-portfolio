@@ -1,0 +1,28 @@
+ <section class="position-relative iq-manufac-work iq-pb-70">
+                <div class="container">
+                    <div class="row mb-5">
+                        <div class="col-lg-4 pr-3 border-right">
+                            <div class="title-box wow fadeInUp mb-0 text-left" >
+                                <span class="title-design">
+                                    <app-title-section [titleSectionProp]="titleSectionProp"></app-title-section>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="col-lg-8 pl-lg-5 align-self-center">
+                            <p class="mb-0">There are many variations of passages fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution.</p>
+                        </div>
+                    </div>
+                    <div class="row pt-3">
+                            <div *ngFor="let list of Lists" class="col-md-6 col-lg-4 col-sm-6">
+                                <div class="consult-services position-relative wow fadeInUp default none default  text-left">
+                                <div class="circle-effect">
+                                <img src="{{ list.image }}" class="img-fluid" alt="fancybox">
+                                </div><h4 class="mb-2">{{ list.title }}</h4>
+                                <p class="mb-0">{{list.desc}}</p>
+                                <span class="number">{{ list.number }}</span>
+                                </div>
+
+                            </div>
+                    </div>
+                </div>
+            </section>

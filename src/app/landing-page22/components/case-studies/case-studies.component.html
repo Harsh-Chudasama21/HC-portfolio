@@ -1,0 +1,245 @@
+<div class="main-content">
+  <section class="overview-block-ptb iq-pb-70">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-12 fadeInUp animated">
+          <div class="title-box wow fadeInUp text-center">
+            <span class="title-design">CASE STUDIES</span>
+            <h2>We have Completed Thousand of Projects</h2>
+          </div>
+        </div>
+        <div class="col-md-12">
+          <div
+            id="features"
+            class="iq-amazing-tab iq-minimal-tab wow fadeInUp"
+            data-wow-delay="1s"
+          >
+            <div class="row">
+              <div class="col-lg-12">
+                <ul
+                  class="nav justify-content-center"
+                  id="myTab"
+                  role="tablist"
+                >
+                  <li>
+                    <a
+                      class="nav-link show active"
+                      id="all-tab"
+                      data-toggle="tab"
+                      href="#all"
+                      role="tab"
+                      aria-selected="true"
+                      >All<span class="post_no">8</span></a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="nav-link"
+                      id="design-tab"
+                      data-toggle="tab"
+                      href="#design"
+                      role="tab"
+                      >Design<span class="post_no">3</span></a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="nav-link"
+                      id="html-tab"
+                      data-toggle="tab"
+                      href="#html"
+                      role="tab"
+                      >HTML<span class="post_no">2</span></a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="nav-link"
+                      id="photography-tab"
+                      data-toggle="tab"
+                      href="#photography"
+                      role="tab"
+                      >Photography<span class="post_no">3</span></a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="nav-link"
+                      id="video-tab"
+                      data-toggle="tab"
+                      href="#video"
+                      role="tab"
+                      >Video<span class="post_no">1</span></a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="tab-content">
+              <div class="tab-pane active show" id="all">
+                <div class="row">
+                  <div
+                    *ngFor="let list1 of List1"
+                    class="col-lg-4 col-md-6 text-left align-self-center"
+                  >
+                    <div class="iq-masonry-item item video">
+                      <div class="iq-portfolio">
+                        <a href="./portfolio-details" class="iq-portfolio-img"
+                          ><img
+                            width="1260"
+                            height="954"
+                            src="{{ list1.img }}"
+                            class="attachment-post-thumbnail size-post-thumbnail wp-post-image"
+                            alt=""
+                        /></a>
+                        <div class="iq-portfolio-content text-center">
+                          <div class="details-box clearfix">
+                            <div class="consult-details">
+                              <a href="./portfolio-details">
+                                <h5 class="text-hover">{{ list1.title }}</h5>
+                              </a>
+                              <p class="mb-0">{{ list1.subtitle }}</p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tab-pane" id="design">
+                <div class="row">
+                  <div
+                    *ngFor="let list2 of List2"
+                    class="col-lg-4 col-md-6 text-left align-self-center"
+                  >
+                    <div class="iq-masonry-item item design">
+                      <div class="iq-portfolio">
+                        <a href="./portfolio-details" class="iq-portfolio-img"
+                          ><img
+                            width="1260"
+                            height="954"
+                            src="{{ list2.img }}"
+                            class="attachment-post-thumbnail size-post-thumbnail wp-post-image"
+                            alt=""
+                        /></a>
+                        <div class="iq-portfolio-content text-center">
+                          <div class="details-box clearfix">
+                            <div class="consult-details">
+                              <a href="./portfolio-details">
+                                <h5 class="text-hover">{{ list2.title }}</h5>
+                              </a>
+                              <p class="mb-0">{{ list2.subtitle }}</p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tab-pane" id="html">
+                <div class="row">
+                  <div
+                    *ngFor="let list3 of List3"
+                    class="col-lg-4 col-md-6 text-left align-self-center"
+                  >
+                    <div class="iq-masonry-item item html">
+                      <div class="iq-portfolio">
+                        <a href="./portfolio-details" class="iq-portfolio-img"
+                          ><img
+                            width="1260"
+                            height="954"
+                            src="{{ list3.img }}"
+                            class="attachment-post-thumbnail size-post-thumbnail wp-post-image"
+                            alt=""
+                        /></a>
+                        <div class="iq-portfolio-content text-center">
+                          <div class="details-box clearfix">
+                            <div class="consult-details">
+                              <a href="./portfolio-details">
+                                <h5 class="text-hover">{{ list3.title }}</h5>
+                              </a>
+                              <p class="mb-0">{{ list3.subtitle }}</p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tab-pane" id="photography">
+                <div class="row">
+                  <div
+                    *ngFor="let list4 of List4"
+                    class="col-lg-4 col-md-6 text-left align-self-center"
+                  >
+                    <div class="iq-masonry-item item photography">
+                      <div class="iq-portfolio">
+                        <a href="./portfolio-details" class="iq-portfolio-img"
+                          ><img
+                            width="1260"
+                            height="954"
+                            src="{{ list4.img }}"
+                            class="attachment-post-thumbnail size-post-thumbnail wp-post-image"
+                            alt=""
+                        /></a>
+                        <div class="iq-portfolio-content text-center">
+                          <div class="details-box clearfix">
+                            <div class="consult-details">
+                              <a href="./portfolio-details">
+                                <h5 class="text-hover">{{ list4.subtitle }}</h5>
+                              </a>
+                              <p class="mb-0">{{ list4.subtitle }}</p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tab-pane" id="video">
+                <div class="row">
+                  <div
+                    *ngFor="let list5 of List5"
+                    class="col-lg-4 col-md-6 text-left align-self-center"
+                  >
+                    <div class="iq-masonry-item item video">
+                      <div class="iq-portfolio">
+                        <a href="./portfolio-details" class="iq-portfolio-img"
+                          ><img
+                            width="1260"
+                            height="954"
+                            src="{{ list5.img }}"
+                            class="attachment-post-thumbnail size-post-thumbnail wp-post-image"
+                            alt=""
+                        /></a>
+                        <div class="iq-portfolio-content text-center">
+                          <div class="details-box clearfix">
+                            <div class="consult-details">
+                              <a href="./portfolio-details">
+                                <h5 class="text-hover">{{ list5.title }}</h5>
+                              </a>
+                              <p class="mb-0">{{ list5.subtitle }}</p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Project End -->
+</div>

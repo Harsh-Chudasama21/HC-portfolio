@@ -1,0 +1,29 @@
+.clients-box {
+  height: 120px; 
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+/* Hover: subtle lift only */
+.clients-box:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 28px rgba(15, 118, 110, 0.25);
+}
+
+/* Logo image */
+.clients-box img {
+  max-height: 70px;
+  max-width: 100%;
+  object-fit: contain;
+  transition: filter 0.3s ease, opacity 0.3s ease;
+}
+
+/* Gentle logo emphasis */
+.clients-box:hover img {
+  filter: drop-shadow(0 4px 8px rgba(15, 118, 110, 0.3));
+  opacity: 1;
+}
+.owl-stage-outer {
+  overflow: visible;
+}

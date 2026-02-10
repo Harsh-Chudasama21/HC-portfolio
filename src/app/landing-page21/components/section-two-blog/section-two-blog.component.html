@@ -1,0 +1,132 @@
+<section class="position-relative overview-block-ptb">
+  <div class="container">
+    <div class="row layer-fly-one">
+      <div class="col-md-12">
+        <div class="title-box wow fadeInUp title-shadow text-center">
+          <app-title-section
+            [titleSectionProp]="titleSectionProp"
+          ></app-title-section>
+        </div>
+        <div class="xamin-recentblog v1">
+          <div
+            class="owl-carousel owl-loaded owl-drag"
+            data-dots="false"
+            data-nav="false"
+            data-items="3"
+            data-items-laptop="3"
+            data-items-tab="2"
+            data-items-mobile="1"
+            data-items-mobile-sm="1"
+            data-autoplay="true"
+            data-loop="true"
+          >
+            <div *ngFor="let list1 of List1" class="item">
+              <div class="iq-blog-box mb-0">
+                <div class="iq-blog-image clearfix">
+                  <img
+                    src="./assets/images/about-us/02.png"
+                    class="img-fluid center-block"
+                    alt="blogimage1"
+                  />
+                  <ul class="iq-blogtag">
+                    <li>
+                      <a href="./blog">{{ list1.name }}</a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="iq-blog-detail">
+                  <div class="iq-blog-meta">
+                    <ul>
+                      <li class="list-inline-item">
+                        <a href="./blog-details" rel="bookmark">
+                          <time
+                            class="entry-date published updated"
+                            datetime="2019-09-26T06:49:49+00:00"
+                            >{{ list1.time }}
+                          </time>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="blog-title">
+                    <a href="./blog-details">
+                      <h4>{{ list1.title }}</h4>
+                    </a>
+                  </div>
+                  <p>
+                    {{ list1.desc }}
+                  </p>
+                  <div class="blog-button">
+                    <a class="button-link" href="./blog-details"
+                      >{{ list1.btn
+                      }}<i class="fa fa-angle-right" aria-hidden="true"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--SECOND BLOG-->
+          <div
+            class="owl-carousel owl-loaded owl-drag mt-5"
+            data-dots="false"
+            data-nav="false"
+            data-items="3"
+            data-items-laptop="3"
+            data-items-tab="2"
+            data-items-mobile="1"
+            data-items-mobile-sm="1"
+            data-autoplay="true"
+            data-loop="true"
+          >
+            <div *ngFor="let list1 of List1" class="item">
+              <div class="iq-blog-box mb-0">
+                <div class="iq-blog-image clearfix">
+                  <img
+                    src="./assets/images/about-us/02.png"
+                    class="img-fluid center-block"
+                    alt="blogimage1"
+                  />
+                  <ul class="iq-blogtag">
+                    <li>
+                      <a href="./blog">{{ list1.name }}</a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="iq-blog-detail">
+                  <div class="iq-blog-meta">
+                    <ul>
+                      <li class="list-inline-item">
+                        <a href="./blog-details" rel="bookmark">
+                          <time
+                            class="entry-date published updated"
+                            datetime="2019-09-26T06:49:49+00:00"
+                            >{{ list1.time }}
+                          </time>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="blog-title">
+                    <a href="./blog-details">
+                      <h4>{{ list1.title }}</h4>
+                    </a>
+                  </div>
+                  <p>
+                    {{ list1.desc }}
+                  </p>
+                  <div class="blog-button">
+                    <a class="button-link" href="./blog-details"
+                      >{{ list1.btn
+                      }}<i class="fa fa-angle-right" aria-hidden="true"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

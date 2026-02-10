@@ -1,0 +1,34 @@
+<div class="position-relative iq-chart-data overview-block-pb">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-12 col-lg-5">
+        <div
+          class="vc_chart vc_round-chart wpb_content_element"
+          data-vc-legend="1"
+          data-vc-tooltips="1"
+          data-vc-animation="easeInOutCubic"
+          data-vc-stroke-color="#ffffff"
+          data-vc-type="doughnut"
+          data-vc-values='[{"value":60,"color":"#437deb","highlight":"#185ee3","label":"High"},{"value":40,"color":"#53e2d9","highlight":"#27dbcf","label":"Medium"},{"value":10,"color":"#8ab4f7","highlight":"#5a95f4","label":"Low"}]'
+        >
+          <div class="vc_chart-with-legend">
+            <canvas class="vc_round-chart-canvas" width="1" height="1"></canvas>
+          </div>
+          <ul class="vc_chart-legend">
+            <li><span style="background-color: #437deb"></span>High</li>
+            <li><span style="background-color: #53e2d9"></span>Medium</li>
+            <li><span style="background-color: #8ab4f7"></span>Low</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-md-12 col-lg-7">
+        <apx-chart
+          [series]="chartOptions.series"
+          [chart]="chartOptions.chart"
+          [xaxis]="chartOptions.xaxis"
+        ></apx-chart>
+      </div>
+    </div>
+  </div>
+</div>

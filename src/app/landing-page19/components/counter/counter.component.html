@@ -1,0 +1,21 @@
+<div class="xamin-blue-bg py-5">
+  <div class="container">
+    <div class="row">
+      <div *ngFor="let list of List" class="col-md-3 mb-3 mb-md-0">
+        <div class="iq-timer style1 text-center">
+          <div class="timer-details">
+            <span
+              class="timer"
+              [countUp]="list.value"
+              [options]="{ enableScrollSpy: true }"
+            >
+              0
+            </span>
+            <i class="{{ list.icon }}" aria-hidden="true"></i>
+            <p>{{ list.text }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

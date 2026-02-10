@@ -1,0 +1,25 @@
+<!-- Header component start-->
+<app-header
+  [logoImg]="logoImage"
+  [navItemList]="navItems"
+  [contactInfo]="contactInfo"
+></app-header>
+<!-- Header component end-->
+<!-- START REVOLUTION SLIDER -->
+<app-revolution-slider17></app-revolution-slider17>
+<!-- END REVOLUTION SLIDER -->
+<!-- MainContent -->
+<div class="main-content">
+  <app-ourclient [List]="List"></app-ourclient>
+  <app-case-studies></app-case-studies>
+  <app-about-us></app-about-us>
+  <app-our-services></app-our-services>
+  <app-awards></app-awards>
+  <app-our-testimonial></app-our-testimonial>
+</div>
+<!-- Footer start -->
+<app-footer
+  [logoImg]="footerLogoImage"
+  [contactInfo]="contactInfo"
+></app-footer>
+<!-- Footer end -->

@@ -1,0 +1,61 @@
+<div class="position-relative overview-block-ptb iq-pb-70">
+  <div class="container">
+    <div class="row">
+      <div class="col-sm-12">
+        <app-title-section
+          [titleSectionProp]="titleSectionProp"
+        ></app-title-section>
+      </div>
+    </div>
+    <div class="col-sm-12">
+      <div
+        class="owl-carousel client-logo iq-padding-lr"
+        data-dots="false"
+        data-nav="false"
+        data-items="4"
+        data-items-laptop="3"
+        data-items-tab="3"
+        data-items-mobile="1"
+        data-items-mobile-sm="1"
+        data-autoplay="true"
+        data-loop="true"
+        data-margin="30"
+      >
+        <div *ngFor="let list1 of List1" class="item">
+          <div class="clients-box box-shadow">
+            <img
+              class="img-fluid client-img"
+              src="./assets/images/clients/{{ list1.img }}"
+              alt="image0"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-12">
+      <div
+        class="owl-carousel client-logo"
+        data-dots="false"
+        data-nav="false"
+        data-items="5"
+        data-items-laptop="4"
+        data-items-tab="3"
+        data-items-mobile="1"
+        data-items-mobile-sm="1"
+        data-autoplay="true"
+        data-loop="true"
+        data-margin="30"
+      >
+        <div *ngFor="let list2 of List2" class="item">
+          <div class="clients-box box-shadow">
+            <img
+              class="img-fluid client-img"
+              src="./assets/images/clients/{{ list2.img }}"
+              alt="image0"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

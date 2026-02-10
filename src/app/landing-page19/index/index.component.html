@@ -1,0 +1,27 @@
+<!-- Header component start-->
+<app-header
+  [headeClass]="'style-one position-relative'"
+  [logoImg]="logoImage"
+  [navItemList]="navItems"
+  [contactInfo]="contactInfo"
+></app-header>
+<!-- Header component end-->
+<!-- START REVOLUTION SLIDER -->
+<app-revolution-slider19></app-revolution-slider19>
+<!-- END REVOLUTION SLIDER -->
+<!-- MainContent -->
+<div class="main-content">
+  <app-choice></app-choice>
+  <app-our-client [List]="List"></app-our-client>
+  <app-features></app-features>
+  <app-type></app-type>
+  <app-counter-component></app-counter-component>
+  <app-testimonial></app-testimonial>
+  <app-section-eight></app-section-eight>
+</div>
+<!-- Footer start -->
+<app-footer
+  [logoImg]="footerLogoImage"
+  [contactInfo]="contactInfo"
+></app-footer>
+<!-- Footer end -->

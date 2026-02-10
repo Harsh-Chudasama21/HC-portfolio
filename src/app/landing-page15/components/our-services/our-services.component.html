@@ -1,0 +1,25 @@
+<section class="position-relative overview-block-pb iq-pb-70">
+  <div class="container">
+    <div class="row">
+      <div class="col-sm-12">
+        <app-title-section
+          [titleSectionProp]="titleSectionProp"
+        ></app-title-section>
+      </div>
+    </div>
+    <div class="row">
+      <div *ngFor="let list of Lists" class="col-md-6 col-lg-4 col-sm-6">
+        <div class="iq-xamin-works text-center">
+          <div class="step-img">
+            <i aria-hidden="true" class="flaticon flaticon-analytics"></i>
+            <div class="step-number">{{ list.number }}</div>
+          </div>
+          <h4>{{ list.title }}</h4>
+          <p class="mb-0">
+            {{ list.desc }}
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

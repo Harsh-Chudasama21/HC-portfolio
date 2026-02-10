@@ -1,0 +1,25 @@
+<!-- Header component start-->
+<app-header
+  [logoImg]="logoImage"
+  [navItemList]="navItems"
+  [contactInfo]="contactInfo"
+></app-header>
+<!-- Header component end-->
+<!-- START REVOLUTION SLIDER -->
+<app-banking-graph></app-banking-graph>
+<!-- END REVOLUTION SLIDER -->
+<!-- MainContent -->
+<div class="main-content">
+  <app-our-client [List]="List"></app-our-client>
+  <app-about-us></app-about-us>
+  <app-specializing-in></app-specializing-in>
+  <app-industry-expertise></app-industry-expertise>
+  <app-case-studies></app-case-studies>
+  <app-blog></app-blog>
+</div>
+<!-- Footer start -->
+<app-footer
+  [logoImg]="footerLogoImage"
+  [contactInfo]="contactInfo"
+></app-footer>
+<!-- Footer end -->

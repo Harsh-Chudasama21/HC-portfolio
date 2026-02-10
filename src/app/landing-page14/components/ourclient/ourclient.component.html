@@ -1,0 +1,33 @@
+<div class="position-relative overview-block-ptb">
+  <div class="container">
+    <div class="row">
+      <div class="col-sm-12">
+        <div
+          class="owl-carousel client-logo client-bg-shadow"
+          data-dots="false"
+          data-nav="false"
+          data-items="5"
+          data-items-laptop="4"
+          data-items-tab="3"
+          data-items-mobile="1"
+          data-items-mobile-sm="1"
+          data-autoplay="true"
+          data-loop="true"
+          data-margin="30"
+        >
+          <div *ngFor="let lists of List" class="item">
+            <div class="item">
+              <div class="clients-box hover-effct">
+                <img
+                  src="./assets/images/awards/{{ lists.img }}"
+                  class="img-fluid"
+                  alt="awards"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

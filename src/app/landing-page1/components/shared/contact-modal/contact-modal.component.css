@@ -1,0 +1,67 @@
+/* Modal backdrop blur */
+.demo-modal .modal-dialog {
+  transform: scale(0.9);
+  transition: all 0.35s ease;
+}
+
+.demo-modal.show .modal-dialog {
+  transform: scale(1);
+}
+
+/* Modal box */
+.demo-modal .modal-content {
+  border-radius: 18px;
+  overflow: hidden;
+  border: none;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.25);
+}
+
+/* Header */
+.demo-modal .modal-header {
+  background: linear-gradient(135deg, #0f766e, #14b8a6);
+  color: #fff;
+  padding: 20px 25px;
+  border-bottom: none;
+}
+
+.demo-modal .modal-title {
+  font-weight: 600;
+}
+
+.demo-modal .close {
+  color: #fff;
+  opacity: 1;
+  font-size: 28px;
+}
+
+/* Sub text */
+.modal-subtext {
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.demo-modal .form-control {
+  border-radius: 10px;
+  padding: 12px 14px;
+  border: 1px solid #e5e7eb;
+  transition: all 0.25s ease;
+}
+
+.demo-modal .form-control:focus {
+  border-color: #14b8a6;
+  box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.2);
+}
+
+/* Button */
+.demo-modal .blue-btn {
+  border-radius: 30px;
+  padding: 10px 28px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.demo-modal .blue-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(20, 184, 166, 0.35);
+}

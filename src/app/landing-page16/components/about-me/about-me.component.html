@@ -1,0 +1,38 @@
+<section class="position-relative overflow-hidden">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-5">
+        <div *ngFor="let list of List" class="iq-higher-edu">
+          <img src="./assets/images/others/02.png" class="img-fluid" alt="" />
+        </div>
+      </div>
+      <div class="col-lg-7 wow fadeInUp align-items-center">
+        <div class="title-box wow fadeInUp text-left">
+          <span class="title-design">About me</span>
+          <h2>Improving Higher Education</h2>
+          <p>
+            Consectetur fact that a reader will be distracted by the readable
+            content of a page when looking at its layout. The point of using
+            Lorem Ipsum is that it has a more-or-less normal distribution of
+            letters.
+          </p>
+        </div>
+
+        <ul *ngFor="let list of List" class="iq-about-edu">
+          <li>
+            <a
+              ><span class="header">{{ list.title }}</span
+              ><span class="content">{{ list.properties }}</span></a
+            >
+          </li>
+        </ul>
+
+        <div class="text-left mt-4">
+          <a class="button blue-btn button-icon" href="#"
+            ><span class="btn-effect"> Read More</span></a
+          >
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

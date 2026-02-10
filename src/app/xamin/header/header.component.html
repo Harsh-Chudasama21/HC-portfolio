@@ -1,0 +1,127 @@
+<!-- Header -->
+<header class="style-one" id="main-header">
+  <div class="container-fluid sub-header">
+    <div class="row">
+      <div class="col-auto">
+        <div class="number-info">
+          <ul class="list-inline">
+            <li class="list-inline-item">
+              <a href="mailto:{{ contactInfo.email }}"><i class="fa fa-envelope"></i>{{ contactInfo.email }}</a>
+            </li>
+            <li class="list-inline-item">
+              <a href="tel:{{ contactInfo.contactNumber }}"><i class="fa fa-phone"></i>{{ contactInfo.contactNumber
+                }}</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-auto ml-auto sub-main">
+        <div class="social-icone">
+          <ul class="list-inline">
+            <li class="d-inline">
+              <a href="#"><i class="fa fa-facebook-f"></i></a>
+            </li>
+            <li class="d-inline">
+              <a href="#"><i class="fa fa-twitter"></i></a>
+            </li>
+            <li class="d-inline">
+              <a href="#"><i class="fa fa-instagram"></i></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container-fluid main-header">
+    <div class="row">
+      <div class="col-sm-12">
+        <nav class="navbar navbar-expand-lg navbar-light">
+          <a class="navbar-brand" href="#">
+            <!-- <img
+              id="{{ logoId ? 'logo_img' : '' }}"
+              class="img-fluid logo"
+              src="{{ logoImg }}"
+              alt="Xamin"
+            /> -->
+            <app-loader-logo></app-loader-logo>
+          </a>
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"><i class="ion-navicon"></i></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <div class="menu-main-menu-container">
+              <ul id="top-menu" class="navbar-nav ml-auto">
+                <li class="menu-item {{
+                    option.isCurrent !== undefined && option.isCurrent
+                      ? 'current-menu-item'
+                      : ''
+                  }}" *ngFor="let option of navItemList">
+                  <a href="{{ option.href }}">{{ option.title }}</a><i *ngIf="option.submenu"
+                    class="fa fa-angle-down toggledrop" aria-hidden="true"></i>
+                  <ul class="sub-menu menu" *ngIf="option.submenu">
+                    <li *ngFor="let child of option.submenu" class="menu-item {{
+                        child.isCurrent !== undefined && child.isCurrent
+                          ? 'current-menu-item'
+                          : ''
+                      }}">
+                      <a class="isubmenu" [routerLink]="child.href" [routerLinkActive]="['active']"
+                        [routerLinkActiveOptions]="{ exact: true }">{{ child.title }}</a><i *ngIf="child.submenu"
+                        class="fa fa-angle-down toggledrop" aria-hidden="true"></i>
+                      <ul class="sub-menu" *ngIf="child.submenu">
+                        <li class="menu-item" *ngFor="let subchild of child.submenu">
+                          <a class="isubmenu" [routerLink]="subchild.href" [routerLinkActive]="['active']"
+                            [routerLinkActiveOptions]="{ exact: true }">{{ subchild.title }}</a>
+                        </li>
+                      </ul>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="sub-main">
+            <nav aria-label="breadcrumb">
+              <div class="blue-btn button">
+                <a href="javascript:void(0)" data-bs-toggle="modal" data-bs-target="#resumeModal">
+                  Download Resume
+                </a>
+              </div>
+
+              <!-- Resume Modal -->
+              <div class="modal fade" id="resumeModal" tabindex="-1" aria-labelledby="resumeModalLabel"
+                aria-hidden="true" data-bs-backdrop="false">
+                <div class="modal-dialog modal-xl modal-dialog-centered">
+                  <div class="modal-content">
+
+                    <div class="modal-header iq-bg-over">
+                      <h5 class="modal-title" id="resumeModalLabel">
+                        Harsh Chudasama – Resume
+                      </h5>
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+
+                    <div class="modal-body p-0" style="height: 80vh;">
+                      <iframe src="assets/pdf/Harsh_Chudasama-Web_Developer.pdf" width="100%" height="100%"
+                        style="border: none;"></iframe>
+                    </div>
+
+                    <div class="modal-footer">
+                      <a href="assets/pdf/Harsh_Chudasama-Web_Developer.pdf"
+                        download="Harsh_Chudasama-Web_Developer.pdf" class="btn blue-btn button">
+                        Download PDF
+                      </a>
+                      <button type="button" class="btn bg-secondary button" data-bs-dismiss="modal">
+                        Close
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </nav>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </div>
+</header>        
