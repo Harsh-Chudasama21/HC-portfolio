@@ -8,10 +8,10 @@ export class SectionVerticalTwoComponent implements OnInit {
 
   titleSectionProp: any = {
     class: 'text-left',
-    title: 'My Working Stratergy',
+    title: 'What I Do Best',
     subTitle: 'See Development In Action',
     // tslint:disable-next-line:max-line-length
-    description: 'It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.It is a long established fact.'
+    description: 'From crafting modern UI design templates to building responsive front-end interfaces, I focus on delivering smooth and intuitive user experiences. My full-stack expertise allows me to develop complete, scalable solutions with both performance and design in mind.'
   };
 
 
